@@ -1,0 +1,7 @@
+CREATE DATABASE hotel_booking;
+USE hotel_booking;
+SHOW TABLES;
+SELECT * FROM users;
+SELECT * FROM hotels;
+SELECT * FROM rooms;
+SELECT * FROM bookings;
